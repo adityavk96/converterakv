@@ -1,4 +1,4 @@
-```jsx
+
 import React, { useState, useRef, useEffect } from 'react';
 import {
   Home,
@@ -197,4 +197,3 @@ const Header = () => {
 };
 
 export default Header;
-```
