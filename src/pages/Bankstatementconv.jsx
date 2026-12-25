@@ -195,7 +195,7 @@ const clean = (value) =>
  * These codes are transfer types - never part of a vendor name.
  */
 const TXN_TYPE_PREFIX =
-  /^(RTGS|NEFT|IMPS|INFT|MMT|UPI|ACH|ECS|CLG|POS|ATM|INB|MB)[O0Q|]{0,2}\s*[:;\/-\u2013]\s*/i;
+  /^(RTGS|NEFT|IMPS|INFT|MMT|UPI|ACH|ECS|CLG|POS|ATM|INB|MB)[O0Q|]{0,2}\s*[:;/-\u2013]\s*/i;
 
 function normaliseTxnType(value) {
   const text = clean(value);
