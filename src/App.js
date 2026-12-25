@@ -1,4 +1,3 @@
-import React from 'react';
 import './App.css';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Header from './pages/Header';
@@ -8,6 +7,7 @@ import WordToPDF from './pages/WordToPDF';
 import PDFMerger from './pages/PDFMerger';
 import Reducefilesize from './pages/Reducefilesize';
 import Calculator from './pages/Calculator';
+import Bankstatementconv from './pages/Bankstatementconv';
 
 function App() {
   return (
@@ -22,6 +22,7 @@ function App() {
             <Route path="/pdf-merger" element={<PDFMerger />} />
             <Route path="/reduce-file-size" element={<Reducefilesize />} />
             <Route path="/Calculator" element={<Calculator />} />
+            <Route path="/Bankstatementconv" element={<Bankstatementconv />} /> 
           </Routes>
         </main>
        </BrowserRouter>

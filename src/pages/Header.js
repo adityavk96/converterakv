@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Home, FileText, Image, Layers, Scissors, Calculator } from 'lucide-react';
+import { Home, FileText, Image, Layers, Scissors, Calculator} from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Header = () => {
@@ -66,6 +66,12 @@ const Header = () => {
             <Calculator className="text-white w-5 h-5" />
             <Link to="/Calculator" className="text-white hover:text-gray-200 font-medium transition duration-300">
               EMI Calculator
+            </Link>
+          </li>
+           <li className="flex items-center space-x-1">
+            <Calculator className="text-white w-5 h-5" />
+            <Link to="/Bankstatementconv" className="text-white hover:text-gray-200 font-medium transition duration-300">
+              Bank Statement to Excel
             </Link>
           </li>
         </ul>
@@ -159,6 +165,16 @@ const Header = () => {
               onClick={() => setMenuOpen(false)}
             >
               EMI Calculator
+            </Link>
+          </li>
+          <li className="flex items-center space-x-1">
+            <Calculator className="text-white w-5 h-5" />
+            <Link
+              to="/Bankstatementconv"
+              className="text-white hover:text-gray-200 font-medium transition duration-300"
+              onClick={() => setMenuOpen(false)}
+            >
+              Bank Statement to Excel
             </Link>
           </li>
         </ul>
